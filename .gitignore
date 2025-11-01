@@ -1,0 +1,7 @@
+.env
+
+plots/
+pickles/
+__pycache__/
+
+*.pyc
