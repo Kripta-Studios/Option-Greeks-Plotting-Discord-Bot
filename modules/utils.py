@@ -100,7 +100,7 @@ def expir_to_datetime(expir: str):
 
         _, last = monthrange(this_friday.year, this_friday.month)
         first = datetime.datetime(this_friday.year, this_friday.month, 1)
-        last = datetime.datetime(this_friday.year, this_friday.month, last)
+        last = datetime.datetime(this_friday.year+1, this_friday.month, last)
         calendar = xcals.get_calendar("XNYS", start=first, end=last)
         trading_days = calendar.sessions.to_pydatetime()
         trading_dates = [d.date() for d in trading_days]
